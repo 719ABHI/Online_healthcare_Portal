@@ -18,8 +18,10 @@ body {
 }
 
 .heart-container {
-  max-width: 700px;
-  margin: 140rem auto 2rem auto; /* Adjusted from 100rem to 10rem */
+  max-width: 500px;
+ /* top:75px; */
+  margin: 0 auto;
+  margin: 150rem auto 2rem auto;
   padding: 2rem;
   background-color: #ffffff;
   border-radius: 12px;
@@ -45,15 +47,65 @@ body {
   color: #1d3557;
 }
 
-/* Inputs & selects */
-.heart-container input,
-.heart-container select {
-  width: 100%;
+/* .form-group{
+  margin-top:2pm;
+
+} */
+
+/* Input and info button wrapper */
+.input-with-info {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.input-with-info input,
+.input-with-info select {
+  flex: 1;
   padding: 0.75rem;
   margin-top: 0.3rem;
+  margin-right: 0.5rem;
   border: 1px solid #ccc;
   border-radius: 6px;
   font-size: 14px;
+}
+
+/* Info button */
+.info-button {
+  background-color: #eee;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  padding: 0;
+  margin-top: 0.3rem;
+  transition: background-color 0.3s ease;
+}
+
+.info-button:hover {
+  background-color: #ccc;
+}
+
+/* Tooltip */
+.tooltip {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  background-color: #f1f1f1;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 13px;
+  width: 100%;
+  z-index: 2;
+  margin-top: 0.3rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
 
 /* Button styles */
@@ -81,12 +133,12 @@ body {
 /* Background slideshow animation */
 @keyframes backgroundSlideshow {
   0% {
-    background-image: url('C:\Users\abhis\Downloads\Mior_project\frontend\src\assets\brain.png');
+    background-image: url('C:\\Users\\abhis\\Downloads\\Mior_project\\frontend\\src\\assets\\brain.png');
   }
   50% {
-    background-image: url('C:\Users\abhis\Downloads\Mior_project\frontend\src\assets\heart.png');
+    background-image: url('C:\\Users\\abhis\\Downloads\\Mior_project\\frontend\\src\\assets\\heart.png');
   }
   100% {
-    background-image: url('C:\Users\abhis\Downloads\Mior_project\frontend\src\assets\brain.png');
+    background-image: url('C:\\Users\\abhis\\Downloads\\Mior_project\\frontend\\src\\assets\\brain.png');
   }
 }
